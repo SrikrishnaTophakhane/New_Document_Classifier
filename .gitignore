@@ -1,0 +1,11 @@
+# Ignore the virtual environment
+venv/
+__pycache__/
+
+# Ignore the dataset (Too large and private)
+DOC DATASET/
+
+# Ignore system files
+.DS_Store
+
+# Note: We WILL upload 'id_classifier.keras' because it is small (~20MB)
